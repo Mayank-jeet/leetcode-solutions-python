@@ -1,6 +1,6 @@
 """
  * LeetCode: 3947 - Maximum Number of Items From Sale II
- * Link: https://leetcode.com/problems/prime-subset-selection-i/
+ * Link: https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/
  * Difficulty: Medium
  * Time: O(nlog(n))
  * Space: O(n)
