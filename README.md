@@ -9,13 +9,15 @@ This repository is maintained as a personal learning resource to improve my unde
 The solutions are organized into folders based on their primary data structure or problem-solving pattern.
 
 ```text
-leetcode-solutions-python/
+leetcode-solutions/
 │
 ├── Backtracking/
 ├── Binary Search/
+├── Design/
 ├── DP/
 ├── Graph/
 ├── Greedy/
+├── Hash Map/
 ├── Linked List/
 ├── Math/
 ├── Prefix Sum/
@@ -35,9 +37,11 @@ Currently, this repository contains solutions for the following topics:
 
 - Backtracking
 - Binary Search
+- Design
 - Dynamic Programming
 - Graph
 - Greedy
+- Hash Map
 - Linked List
 - Math
 - Prefix Sum
@@ -99,13 +103,14 @@ The solutions in this repository use common techniques such as:
 
 - Backtracking
 - Binary Search
-- Breadth-First Search (BFS)
-- Depth-First Search (DFS)
+- Breadth-First Search
+- Depth-First Search
 - Dynamic Programming
+- Greedy
+- Hashing
 - Prefix Sum
 - Sliding Window
 - Two Pointers
-- Greedy
 - Sorting
 - Stack-Based Techniques
 - Queue-Based Techniques
