@@ -49,6 +49,7 @@ Currently, this repository contains solutions for the following topics:
 - Sliding Window
 - Sorting
 - Stack
+- String
 - Tree
 - Two Pointers
 
@@ -123,3 +124,4 @@ The solutions in this repository use common techniques such as:
 
 - GitHub: [@Mayank-jeet](https://github.com/Mayank-jeet)
 - LinkedIn: [Mayank Jeet](https://www.linkedin.com/in/mayank-jeet-211583364/)
+- LeetCode: [m_j_bhardwaj](https://leetcode.com/u/m_j_bhardwaj/)
