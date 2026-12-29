@@ -1,6 +1,6 @@
 """
  * LeetCode: 3872. Longest Arithmetic Sequence After Changing At Most One Element
- * Link: https://leetcode.com/problems/prime-subset-selection-i/
+ * Link: https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/
  * Difficulty: Medium
  * Time: O(n) where n is length of input list
  * Space: O(n)
